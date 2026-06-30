@@ -2,18 +2,22 @@
 export const translations = {
   id: {
     nav: {
-      home: "Home",
-      about: "About",
+      home: "Beranda",
+      about: "Tentang",
+      marketInsight: "Insight Pasar",
+      validation: "Validasi",
+      businessModel: "Model Bisnis",
+      performance: "Kinerja",
       ourTeam: "Tim Kami",
-      opportunityInsight: "Insight Pasar",
-      validationConcept: "Validasi",
-      menu: "Menu",
+      ourJourney: "Kisah Kami",
+      menu: "Produk",
       orderGuide: "Cari & Pesan",
       faq: "FAQ",
       orderNow: "Order Now",
-      bulkOrder: "Bulk Order",
+      bulkOrder: "Pesanan Besar",
       yourOrder: "Order Kamu",
     },
+
     common: {
       orderViaWa: "Order via WhatsApp",
       viewMenu: "Lihat Menu",
@@ -26,6 +30,7 @@ export const translations = {
       addToOrder: "Tambahkan ke Order",
       added: "Ditambahkan",
     },
+
     hero: {
       eyebrow: "New Arrival · Cookies",
       headline: "Treat Yourself, Fix Your Mood.",
@@ -33,17 +38,20 @@ export const translations = {
       primaryCta: "Order Now",
       secondaryCta: "Lihat Menu",
     },
+
     aboutPreview: {
       eyebrow: "About",
       title: "Camilan kecil, mood yang lebih baik.",
       body: "Moobits lahir dari ide sederhana: camilan manis bisa jadi cara kecil untuk bikin hari terasa lebih baik. Dibuat secara homemade, Moobits menghadirkan cookies, bolu, dan brownies dengan rasa yang comforting, tampilan yang menarik, dan harga yang tetap ramah untuk daily treats.",
       cta: "Kenalan dengan Moobits",
     },
+
     newMenu: {
       eyebrow: "New Menu",
       title: "New Menu: Cookies",
       sub: "Empat varian cookies baru dari Moobits, dibuat chewy, fun, dan siap nemenin mood kamu.",
     },
+
     bundle: {
       eyebrow: "Promo Bundle",
       title: "Bundling Cookies 4 Varian",
@@ -52,20 +60,32 @@ export const translations = {
       addCta: "Tambahkan Bundle ke Order",
       note: "Diskon 10% bundle tidak digabung dengan diskon 20% individual cookie.",
     },
+
     bestSeller: {
       eyebrow: "Best Seller",
       title: "Favorit yang bikin nagih.",
       sub: "Menu favorit yang paling cocok buat kamu yang suka bolu lembut dengan isian keju lumer.",
     },
+
     why: {
       eyebrow: "Why Moobits",
       title: "Dibuat dengan hati, dinikmati setiap hari.",
       cards: [
-        { title: "Freshly Made by Order", body: "Produk dibuat berdasarkan pesanan agar rasa dan kualitasnya tetap fresh saat sampai ke customer." },
-        { title: "Affordable Daily Treats", body: "Moobits dibuat untuk jadi camilan manis yang tetap ramah di kantong dan cocok dinikmati sehari-hari." },
-        { title: "Made to Fix Your Mood", body: "Setiap gigitan dibuat untuk kasih rasa comforting, manis, dan hangat di tengah aktivitas kamu." },
+        {
+          title: "Freshly Made by Order",
+          body: "Produk dibuat berdasarkan pesanan agar rasa dan kualitasnya tetap fresh saat sampai ke customer.",
+        },
+        {
+          title: "Affordable Daily Treats",
+          body: "Moobits dibuat untuk jadi camilan manis yang tetap ramah di kantong dan cocok dinikmati sehari-hari.",
+        },
+        {
+          title: "Made to Fix Your Mood",
+          body: "Setiap gigitan dibuat untuk kasih rasa comforting, manis, dan hangat di tengah aktivitas kamu.",
+        },
       ],
     },
+
     explore: {
       eyebrow: "Categories",
       title: "Explore Our Treats",
@@ -78,6 +98,7 @@ export const translations = {
         Brownies: "Padat, fudgy, dan bikin mood langsung naik.",
       },
     },
+
     promo: {
       tag: "Limited Promo",
       title: "Website Launch Promo",
@@ -85,25 +106,45 @@ export const translations = {
       extra: "Bundling Cookies 4 Varian: Diskon 10%",
       cta: "Order Sekarang",
     },
+
     finalCta: {
       title: "Ready to treat yourself?",
       sub: "Pilih menu favorit kamu dan order langsung lewat WhatsApp.",
       cta: "Order Now",
     },
+
     about: {
       eyebrow: "About Moobits",
       title: "About Moobits",
-      body1: "Moobits menghadirkan homemade cookies, bolu, dan brownies fresh by order untuk jadi teman manis di setiap mood kamu.",
-      body2: "Comforting, playful, dan dibuat untuk bikin hari terasa sedikit lebih manis.",
+      body1:
+        "Moobits menghadirkan homemade cookies, bolu, dan brownies fresh by order untuk jadi teman manis di setiap mood kamu.",
+      body2:
+        "Comforting, playful, dan dibuat untuk bikin hari terasa sedikit lebih manis.",
       valuesTitle: "Apa yang membuat Moobits, Moobits.",
       values: [
-        { t: "Homemade", b: "Diolah langsung dari dapur kami dengan sentuhan personal." },
-        { t: "Freshly Made by Order", b: "Setiap pesanan dibuat baru, bukan stok lama." },
-        { t: "Affordable", b: "Harga ramah untuk camilan yang tetap premium." },
-        { t: "Daily Treats", b: "Pas dinikmati sehari-hari, bukan cuma momen spesial." },
-        { t: "Mood Booster", b: "Manis kecil yang bikin hari kamu lebih baik." },
+        {
+          t: "Homemade",
+          b: "Diolah langsung dari dapur kami dengan sentuhan personal.",
+        },
+        {
+          t: "Freshly Made by Order",
+          b: "Setiap pesanan dibuat baru, bukan stok lama.",
+        },
+        {
+          t: "Affordable",
+          b: "Harga ramah untuk camilan yang tetap premium.",
+        },
+        {
+          t: "Daily Treats",
+          b: "Pas dinikmati sehari-hari, bukan cuma momen spesial.",
+        },
+        {
+          t: "Mood Booster",
+          b: "Manis kecil yang bikin hari kamu lebih baik.",
+        },
       ],
     },
+
     menu: {
       eyebrow: "Catalog",
       title: "Menu Moobits",
@@ -120,6 +161,7 @@ export const translations = {
         "Cocok untuk self treat, camilan keluarga, teman kerja atau belajar, meeting, ulang tahun, arisan, pengajian, dan acara santai.",
       ],
     },
+
     orderGuidePage: {
       eyebrow: "Order Guide",
       title: "Cara Order",
@@ -144,38 +186,71 @@ export const translations = {
         "Gift packaging belum tersedia.",
       ],
     },
+
     faq: {
       eyebrow: "FAQ",
       title: "Pertanyaan yang sering ditanya",
       sub: "Semua yang perlu kamu tahu sebelum order Moobits.",
       items: [
-        ["Apakah Moobits ready stock?", "Moobits menggunakan sistem pre-order. Ready stock hanya tersedia jika ada produksi lebih."],
-        ["Bisa order untuk hari yang sama?", "Belum bisa. Pesanan mengikuti jadwal pre-order."],
-        ["Ada minimum order?", "Tidak ada minimum order."],
-        ["Produk tahan berapa lama?", "Produk tahan sekitar 3–5 hari jika disimpan dengan baik di kulkas."],
-        ["Cara simpannya bagaimana?", "Simpan di kulkas dalam wadah tertutup agar tekstur dan rasa tetap terjaga."],
-        ["Bisa dikirim ke luar kota?", "Belum bisa. Untuk saat ini pengiriman hanya untuk area Jakarta."],
-        ["Bisa pickup sendiri?", "Bisa. Area pickup di Sunter, Jakarta Utara. Detail alamat akan diberikan melalui WhatsApp."],
-        ["Bisa request greeting card?", "Bisa, selama request disampaikan saat konfirmasi order."],
-        ["Apakah tersedia hampers?", "Belum tersedia."],
-        ["Bisa pesan untuk acara?", "Bisa untuk arisan, pengajian, meeting, ulang tahun, dan acara santai lainnya."],
-        ["Apakah produk mengandung alergen?", "Ya. Produk mengandung telur, gluten, keju/dairy, dan beberapa varian mengandung almond."],
-        ["Bagaimana jika ada komplain?", "Komplain dapat disampaikan melalui WhatsApp dengan menyertakan detail pesanan dan foto produk."],
+        [
+          "Apakah Moobits ready stock?",
+          "Beberapa produk tersedia ready stock, tetapi sebagian besar dibuat fresh by order agar kualitas, tekstur, dan rasa tetap terjaga saat sampai ke customer.",
+        ],
+        [
+          "Apakah bisa order untuk hari yang sama?",
+          "Bisa, selama slot produksi dan pengiriman masih tersedia. Untuk pesanan dalam jumlah banyak atau custom request, kami sarankan pre-order H-1.",
+        ],
+        [
+          "Apa yang membuat Moobits lebih sehat?",
+          "Moobits menggunakan bahan yang lebih baik, seperti tepung ketan hitam untuk brownies dan cakes, serta tepung singkong untuk cookies dan scoopable cookies. Produk juga menggunakan stevia dan zero-calorie sweetener tanpa pemanis buatan.",
+        ],
+        [
+          "Apakah rasa Moobits tetap manis dan enak?",
+          "Iya. Moobits tetap dirancang sebagai dessert yang rich, satisfying, dan homemade, tetapi dengan pendekatan bahan yang lebih mindful.",
+        ],
+        [
+          "Apakah Moobits menggunakan pemanis buatan?",
+          "Tidak. Moobits menggunakan stevia dan zero-calorie sweetener, tanpa pemanis buatan.",
+        ],
+        [
+          "Apakah ada informasi nutrisi atau bahan produk?",
+          "Moobits sedang mengembangkan pengalaman digital melalui QR code pada kemasan, sehingga customer bisa melihat informasi seperti bahan, nutrition facts, proses produksi, dan informasi produk lainnya.",
+        ],
+        [
+          "Berapa lama produk Moobits bisa bertahan?",
+          "Karena dibuat homemade dan fresh, produk sebaiknya dikonsumsi segera setelah diterima. Untuk penyimpanan lebih lama, simpan di wadah tertutup dan ikuti instruksi penyimpanan dari admin.",
+        ],
+        [
+          "Apakah Moobits bisa dikirim ke luar Jabodetabek?",
+          "Untuk saat ini, pengiriman utama Moobits masih difokuskan di area Jabodetabek agar kualitas produk tetap terjaga sampai ke customer.",
+        ],
+        [
+          "Bagaimana kalau pesanan saya rusak, salah item, atau terlambat?",
+          "Silakan laporkan kendala maksimal 24 jam setelah pesanan diterima melalui form feedback atau WhatsApp admin. Sertakan nomor order, detail masalah, dan foto atau video sebagai bukti.",
+        ],
+        [
+          "Apakah Moobits menyediakan refund atau replacement?",
+          "Ya, Moobits dapat memberikan solusi berupa refund, free replacement, atau voucher kompensasi sesuai hasil review tim terhadap kendala pesanan.",
+        ],
       ],
     },
+
     footer: {
       tagline: "Your Daily Sweet Mood.",
-      brandLine: "Moobits adalah brand homemade sweet treats yang menghadirkan cookies, bolu, dan brownies fresh made untuk jadi teman manis di setiap mood kamu.",
+      brandLine:
+        "Moobits adalah brand homemade sweet treats yang menghadirkan cookies, bolu, dan brownies fresh made untuk jadi teman manis di setiap mood kamu.",
       contact: "Kontak",
       explore: "Jelajahi",
       hours: "Jam Operasional",
       area: "Area",
       rights: "Semua hak dilindungi.",
     },
+
     cart: {
       empty: "Belum ada produk di order kamu. Pilih menu favorit dulu yuk.",
       youOrder: "Order Kamu",
     },
+
     orderPage: {
       eyebrow: "Order Builder",
       title: "Lengkapi Order Kamu",
@@ -220,12 +295,14 @@ export const translations = {
       requiredError: "Lengkapi data order terlebih dahulu.",
       generateBtn: "Generate Invoice",
       regenerateBtn: "Generate Ulang Invoice",
-      invoiceCreated: "Invoice berhasil dibuat. Silakan download atau kirim order ke WhatsApp.",
+      invoiceCreated:
+        "Invoice berhasil dibuat. Silakan download atau kirim order ke WhatsApp.",
       sendWa: "Kirim Order ke WhatsApp",
       downloadPdf: "Download Invoice PDF",
       downloadImg: "Download Invoice Gambar",
       clearCart: "Kosongkan Order",
     },
+
     orderRules: {
       title: "Ketentuan Order",
       items: [
@@ -240,6 +317,7 @@ export const translations = {
         "Gift packaging belum tersedia.",
       ],
     },
+
     deliveryRules: {
       title: "Delivery & Pickup",
       items: [
@@ -253,6 +331,7 @@ export const translations = {
         "Kerusakan akibat proses pengiriman oleh kurir berada di luar tanggung jawab Moobits.",
       ],
     },
+
     paymentRules: {
       title: "Payment",
       items: [
@@ -265,6 +344,7 @@ export const translations = {
         "Jika customer membatalkan bulk order, DP tidak dapat dikembalikan.",
       ],
     },
+
     invoice: {
       title: "Invoice",
       number: "Nomor Invoice",
@@ -301,6 +381,7 @@ export const translations = {
       custom: "Custom Request",
       notes: "Catatan",
     },
+
     bulkOrder: {
       eyebrow: "Bulk Order",
       title: "Bulk Order untuk Acara",
@@ -333,24 +414,30 @@ export const translations = {
       ],
       cta: "Diskusi Bulk Order via WhatsApp",
     },
+
     errors: {
       required: "Lengkapi data order terlebih dahulu.",
     },
   },
+
   en: {
     nav: {
       home: "Home",
       about: "About",
+      marketInsight: "Market Insight",
+      validation: "Validation",
+      businessModel: "Business Model",
+      performance: "Performance",
       ourTeam: "Our Team",
-      opportunityInsight: "Market Insight",
-      validationConcept: "Validation",
-      menu: "Menu",
+      ourJourney: "Our Journey",
+      menu: "Products",
       orderGuide: "Find Us & Order",
       faq: "FAQ",
       orderNow: "Order Now",
       bulkOrder: "Bulk Order",
       yourOrder: "Your Order",
     },
+
     common: {
       orderViaWa: "Order via WhatsApp",
       viewMenu: "View Menu",
@@ -363,6 +450,7 @@ export const translations = {
       addToOrder: "Add to Order",
       added: "Added",
     },
+
     hero: {
       eyebrow: "New Arrival · Cookies",
       headline: "Treat Yourself, Fix Your Mood.",
@@ -370,17 +458,20 @@ export const translations = {
       primaryCta: "Order Now",
       secondaryCta: "View Menu",
     },
+
     aboutPreview: {
       eyebrow: "About",
       title: "A little treat, a better day.",
       body: "Moobits started from a simple idea: sweet treats can be a small way to make the day feel better. Made homemade, Moobits serves cookies, bolu, and brownies with comforting flavors, delightful visuals, and prices that still feel friendly for daily treats.",
       cta: "Meet Moobits",
     },
+
     newMenu: {
       eyebrow: "New Menu",
       title: "New Menu: Cookies",
       sub: "Four new cookie variants from Moobits, made chewy, fun, and ready for your sweet mood.",
     },
+
     bundle: {
       eyebrow: "Promo Bundle",
       title: "4-Variant Cookie Bundle",
@@ -389,20 +480,32 @@ export const translations = {
       addCta: "Add Bundle to Order",
       note: "10% bundle discount does not stack with the 20% individual cookie discount.",
     },
+
     bestSeller: {
       eyebrow: "Best Seller",
       title: "The crowd favorites.",
       sub: "Customer-favorite treats for anyone who loves soft bolu with creamy melted cheese filling.",
     },
+
     why: {
       eyebrow: "Why Moobits",
       title: "Made with care, made to enjoy daily.",
       cards: [
-        { title: "Freshly Made by Order", body: "Products are made based on orders so the taste and quality stay fresh when they reach you." },
-        { title: "Affordable Daily Treats", body: "Moobits is made to be a sweet treat that stays friendly in price and easy to enjoy every day." },
-        { title: "Made to Fix Your Mood", body: "Every bite is made to feel comforting, sweet, and warm in the middle of your day." },
+        {
+          title: "Freshly Made by Order",
+          body: "Products are made based on orders so the taste and quality stay fresh when they reach you.",
+        },
+        {
+          title: "Affordable Daily Treats",
+          body: "Moobits is made to be a sweet treat that stays friendly in price and easy to enjoy every day.",
+        },
+        {
+          title: "Made to Fix Your Mood",
+          body: "Every bite is made to feel comforting, sweet, and warm in the middle of your day.",
+        },
       ],
     },
+
     explore: {
       eyebrow: "Categories",
       title: "Explore Our Treats",
@@ -415,6 +518,7 @@ export const translations = {
         Brownies: "Dense, fudgy, and an instant mood lifter.",
       },
     },
+
     promo: {
       tag: "Limited Promo",
       title: "Website Launch Promo",
@@ -422,25 +526,45 @@ export const translations = {
       extra: "4-Variant Cookie Bundling: 10% Off",
       cta: "Order Now",
     },
+
     finalCta: {
       title: "Ready to treat yourself?",
       sub: "Choose your favorite treat and order directly through WhatsApp.",
       cta: "Order Now",
     },
+
     about: {
       eyebrow: "About Moobits",
       title: "About Moobits",
-      body1: "Moobits serves homemade cookies, bolu, and brownies freshly made by order for your daily sweet mood.",
-      body2: "Comforting, playful, and made to bring a little sweetness to your day.",
+      body1:
+        "Moobits serves homemade cookies, bolu, and brownies freshly made by order for your daily sweet mood.",
+      body2:
+        "Comforting, playful, and made to bring a little sweetness to your day.",
       valuesTitle: "What makes Moobits, Moobits.",
       values: [
-        { t: "Homemade", b: "Baked straight from our kitchen with a personal touch." },
-        { t: "Freshly Made by Order", b: "Every order is made fresh — never old stock." },
-        { t: "Affordable", b: "Friendly prices for treats that still feel premium." },
-        { t: "Daily Treats", b: "Built for everyday, not just special moments." },
-        { t: "Mood Booster", b: "A small sweet that makes your day better." },
+        {
+          t: "Homemade",
+          b: "Baked straight from our kitchen with a personal touch.",
+        },
+        {
+          t: "Freshly Made by Order",
+          b: "Every order is made fresh — never old stock.",
+        },
+        {
+          t: "Affordable",
+          b: "Friendly prices for treats that still feel premium.",
+        },
+        {
+          t: "Daily Treats",
+          b: "Built for everyday, not just special moments.",
+        },
+        {
+          t: "Mood Booster",
+          b: "A small sweet that makes your day better.",
+        },
       ],
     },
+
     menu: {
       eyebrow: "Catalog",
       title: "Moobits Menu",
@@ -457,6 +581,7 @@ export const translations = {
         "Suitable for self-treats, family snacks, work or study treats, meetings, birthdays, arisan, pengajian, and casual events.",
       ],
     },
+
     orderGuidePage: {
       eyebrow: "Order Guide",
       title: "How to Order",
@@ -481,38 +606,71 @@ export const translations = {
         "Gift packaging is not available yet.",
       ],
     },
+
     faq: {
       eyebrow: "FAQ",
       title: "Frequently asked questions",
       sub: "Everything you need to know before ordering Moobits.",
       items: [
-        ["Is Moobits ready stock?", "Moobits uses a pre-order system. Ready stock is only available when there is extra production."],
-        ["Can I order for the same day?", "Not yet. Orders follow the pre-order schedule."],
-        ["Is there a minimum order?", "No minimum order."],
-        ["How long do the products last?", "Products last around 3–5 days if stored properly in the fridge."],
-        ["How should I store the products?", "Keep them refrigerated in a closed container to maintain texture and quality."],
-        ["Can Moobits deliver outside Jakarta?", "Not yet. Delivery is currently available for Jakarta area only."],
-        ["Can I pick up my order?", "Yes. Pickup area is Sunter, North Jakarta. Detailed address will be shared through WhatsApp."],
-        ["Can I request a greeting card?", "Yes, as long as the request is sent during order confirmation."],
-        ["Are hampers available?", "Not yet."],
-        ["Can I order for events?", "Yes, for arisan, pengajian, meetings, birthdays, and other casual events."],
-        ["Do the products contain allergens?", "Yes. Products contain egg, gluten, cheese/dairy, and some variants contain almond."],
-        ["How can I make a complaint?", "Complaints can be sent through WhatsApp with order details and product photos."],
+        [
+          "Is Moobits ready stock?",
+          "Some products may be available as ready stock, but most Moobits products are freshly made by order to maintain quality, texture, and taste.",
+        ],
+        [
+          "Can I order for the same day?",
+          "Yes, as long as production and delivery slots are still available. For bulk orders or custom requests, we recommend pre-ordering one day in advance.",
+        ],
+        [
+          "What makes Moobits healthier?",
+          "Moobits uses better-for-you ingredients, such as black glutinous rice flour for brownies and cakes, and cassava flour for cookies and scoopable cookies. We also use stevia and zero-calorie sweetener with no artificial sweeteners.",
+        ],
+        [
+          "Does Moobits still taste sweet and satisfying?",
+          "Yes. Moobits is designed to remain rich, satisfying, and homemade while using a more mindful ingredient approach.",
+        ],
+        [
+          "Does Moobits use artificial sweeteners?",
+          "No. Moobits uses stevia and zero-calorie sweetener, with no artificial sweeteners.",
+        ],
+        [
+          "Can I see product nutrition or ingredient information?",
+          "Moobits is developing a QR-based digital experience on packaging so customers can access ingredients, nutrition facts, production videos, and other product information.",
+        ],
+        [
+          "How long do Moobits products last?",
+          "Because Moobits products are homemade and freshly made, they are best enjoyed soon after receiving them. For longer storage, keep them in a sealed container and follow the storage instructions from our admin.",
+        ],
+        [
+          "Does Moobits deliver outside Jabodetabek?",
+          "For now, Moobits delivery is mainly focused within the Jabodetabek area to help maintain product quality until it reaches the customer.",
+        ],
+        [
+          "What should I do if my order is damaged, wrong, or late?",
+          "Please report the issue within 24 hours after receiving your order through the feedback form or WhatsApp admin. Include your order number, issue details, and photo or video evidence.",
+        ],
+        [
+          "Does Moobits offer refunds or replacements?",
+          "Yes. Moobits may offer a refund, free replacement, or voucher compensation depending on the team’s review of the order issue.",
+        ],
       ],
     },
+
     footer: {
       tagline: "Your Daily Sweet Mood.",
-      brandLine: "Moobits is a homemade sweet treats brand serving freshly made cookies, bolu, and brownies for your daily sweet mood.",
+      brandLine:
+        "Moobits is a homemade sweet treats brand serving freshly made cookies, bolu, and brownies for your daily sweet mood.",
       contact: "Contact",
       explore: "Explore",
       hours: "Hours",
       area: "Area",
       rights: "All rights reserved.",
     },
+
     cart: {
       empty: "Your order is still empty. Pick your favorite treat first.",
       youOrder: "Your Order",
     },
+
     orderPage: {
       eyebrow: "Order Builder",
       title: "Complete Your Order",
@@ -557,12 +715,14 @@ export const translations = {
       requiredError: "Please complete your order details first.",
       generateBtn: "Generate Invoice",
       regenerateBtn: "Regenerate Invoice",
-      invoiceCreated: "Invoice generated successfully. Please download it or send your order to WhatsApp.",
+      invoiceCreated:
+        "Invoice generated successfully. Please download it or send your order to WhatsApp.",
       sendWa: "Send Order to WhatsApp",
       downloadPdf: "Download Invoice as PDF",
       downloadImg: "Download Invoice as Image",
       clearCart: "Clear Order",
     },
+
     orderRules: {
       title: "Order Rules",
       items: [
@@ -577,6 +737,7 @@ export const translations = {
         "Gift packaging is not available yet.",
       ],
     },
+
     deliveryRules: {
       title: "Delivery & Pickup",
       items: [
@@ -590,6 +751,7 @@ export const translations = {
         "Damage caused during courier delivery is outside Moobits responsibility.",
       ],
     },
+
     paymentRules: {
       title: "Payment",
       items: [
@@ -602,6 +764,7 @@ export const translations = {
         "If the customer cancels a bulk order, the down payment is non-refundable.",
       ],
     },
+
     invoice: {
       title: "Invoice",
       number: "Invoice Number",
@@ -638,6 +801,7 @@ export const translations = {
       custom: "Custom Request",
       notes: "Notes",
     },
+
     bulkOrder: {
       eyebrow: "Bulk Order",
       title: "Bulk Order for Events",
@@ -670,6 +834,7 @@ export const translations = {
       ],
       cta: "Discuss Bulk Order via WhatsApp",
     },
+
     errors: {
       required: "Please complete your order details first.",
     },
