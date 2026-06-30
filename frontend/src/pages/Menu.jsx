@@ -41,7 +41,7 @@ export default function Menu() {
 }, [active, search]);
 
   return (
-    <div data-testid="page-menu">
+    <div data-testid="page-menu" className="fade-up">
       {/* Header */}
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-0">

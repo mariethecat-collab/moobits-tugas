@@ -60,7 +60,7 @@ export default function BulkOrder() {
   };
 
   return (
-    <div data-testid="page-bulk-order">
+    <div data-testid="page-bulk-order" className="fade-up">
       {/* Header */}
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-0">
@@ -90,7 +90,7 @@ export default function BulkOrder() {
             className="rounded-[2rem] bg-white ring-1 ring-black/5 p-6 space-y-5"
           >
             <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-2xl bg-[#9B2C2C]/10 text-[#9B2C2C] flex items-center justify-center">
+              <div className="h-10 w-10 rounded-2xl bg-[#FCD34D] text-[#121212] flex items-center justify-center">
                 <Users size={18} />
               </div>
               <h2 className="font-display text-[19px] font-bold text-[#121212]">
@@ -175,10 +175,14 @@ export default function BulkOrder() {
             <button
               type="submit"
               data-testid="bulk-submit"
-              className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#9B2C2C] px-6 py-3.5 text-[15px] font-semibold text-white hover:bg-[#7e2222] active:scale-[0.98] transition-all"
+              className="group w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#FCD34D] px-6 py-3.5 text-[15px] font-semibold text-[#121212] hover:bg-[#121212] hover:text-white hover:-translate-y-0.5 hover:shadow-lg active:scale-[0.98] transition-all duration-300"
             >
+              <span className="h-2 w-2 rounded-full bg-[#86A789] opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300" />
               {b.cta}
-              <ArrowUpRight size={16} />
+              <ArrowUpRight
+                size={16}
+                className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
             </button>
           </form>
 

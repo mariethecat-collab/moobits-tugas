@@ -1,4 +1,4 @@
-import { ArrowUpRight, Home, PackageCheck, Wallet, CalendarDays, Smile } from "lucide-react";
+import { ArrowUpRight} from "lucide-react";
 import { useLang } from "../i18n/LanguageContext";
 import { useEffect, useState } from "react";
 import { buildGenericWa, LOGO_URL } from "../data/products";
@@ -13,10 +13,20 @@ export default function About() {
     title: "Cookies",
     desc:
       lang === "id"
-        ? "Cookies chewy dengan varian fun: The Classic OG, The Velvet Crush, The Matcha Cookies, dan The Blue Monstiez."
-        : "Chewy cookies with fun variants: The Classic OG, The Velvet Crush, The Matcha Cookies, and The Blue Monstiez.",
+        ? "Cookies chewy dengan varian fun: The Classic OG, The Velvet Crush, The Matcheese Cookies, dan The Blue Monstiez."
+        : "Chewy cookies with fun variants: The Classic OG, The Velvet Crush, The Matcheese Cookies, and The Blue Monstiez.",
     image: "/assets/about/serve-cookies.png",
     bg: "#F6C77B",
+    text: "#3A241C",
+  },
+   {
+    title: "Scoopable Cookies",
+    desc:
+      lang === "id"
+        ? "Scoopable cookies lembut dalam tray 8×8 cm dengan varian Original, Velvet Crush, Matcheese, dan Double Choco. Praktis dinikmati pakai sendok, rich, creamy, dan cocok buat sweet treat harian."
+        : "Soft scoopable cookies in an 8×8 cm tray with Original, Velvet Crush, Matcheese, and Double Choco variants. Easy to enjoy with a spoon, rich, creamy, and perfect for daily sweet treats.",
+    image: "/assets/about/serve-scoopable-cookies.png",
+    bg: "#FCD34D",
     text: "#3A241C",
   },
   {
@@ -61,7 +71,7 @@ export default function About() {
 
   const currentServe = serveSlides[serveIndex];
   return (
-    <div data-testid="page-about">
+    <div data-testid="page-about" className="fade-up">
       {/* Header */}
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-0">
@@ -120,59 +130,61 @@ export default function About() {
 <section className="px-6 sm:px-10 lg:px-20 py-16 bg-[#FDFBF7]">
   <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
     <div className="rounded-3xl bg-white border border-black/5 p-8 shadow-sm">
-    <img
-  src="/assets/about/brand-story.png"
-  alt="Moobits product line up"
-  className="w-full h-52 object-contain rounded-2xl mb-6 bg-[#FDFBF7]"
-/>
+      <img
+        src="/assets/about/brand-story.png"
+        alt="Moobits product line up"
+        className="w-full h-52 object-contain rounded-2xl mb-6 bg-[#FDFBF7]"
+      />
+
       <p className="text-xs uppercase tracking-[0.25em] text-[#8D5B4C] font-bold mb-4">
-  {lang === "id" ? "Cerita Moobits" : "Brand Story"}
-</p>
+        {lang === "id" ? "Cerita Moobits" : "Brand Story"}
+      </p>
 
-<h2 className="text-3xl font-bold text-[#121212] mb-6 leading-tight">
-  {lang === "id"
-    ? "Camilan Manis untuk Mood yang Lebih Baik"
-    : "Sweet Treats for a Better Mood"}
-</h2>
+      <h2 className="text-3xl font-bold text-[#121212] mb-6 leading-tight">
+        {lang === "id"
+          ? "Dessert Lebih Sehat, Tetap Memuaskan"
+          : "Healthier Desserts, Still Deeply Satisfying"}
+      </h2>
 
-<p className="text-[#4B4B4B] leading-8 mb-5">
-  {lang === "id"
-    ? "Moobits lahir dari ide sederhana: camilan manis bisa jadi cara kecil untuk bikin hari terasa lebih baik. Berawal dari kecintaan terhadap sweet treats dan kebiasaan menikmati makanan manis sebagai mood booster, Moobits berkembang menjadi brand homemade yang menghadirkan rasa comforting dan tampilan yang menarik."
-    : "Moobits was born from a simple idea: sweet treats can be a small way to make the day feel better. Starting from a love for sweet treats and the habit of enjoying desserts as a mood booster, Moobits grew into a homemade brand that brings comforting flavors with a playful look."}
-</p>
+      <p className="text-[#4B4B4B] leading-8 mb-5">
+        {lang === "id"
+          ? "Moobits hadir dari keyakinan bahwa menikmati dessert tidak harus selalu terasa berat atau penuh rasa bersalah. Kami membuat homemade sweet treats dengan bahan yang lebih baik, tanpa mengorbankan rasa rich, tekstur lembut, dan pengalaman makan yang tetap memuaskan."
+          : "Moobits was built on the belief that enjoying dessert should not always feel heavy or guilty. We create homemade sweet treats with better-for-you ingredients, without compromising the rich flavor, soft texture, and satisfying experience people expect from real desserts."}
+      </p>
 
-<p className="text-[#4B4B4B] leading-8">
-  {lang === "id"
-    ? "Setiap produk dibuat dengan sentuhan personal, mulai dari cookies chewy, bolu lembut, sampai brownies ketan hitam yang rich."
-    : "Every product is made with a personal touch, from chewy cookies and soft bolu to rich black sticky rice brownies."}
-</p>
+      <p className="text-[#4B4B4B] leading-8">
+        {lang === "id"
+          ? "Brownies dan cakes Moobits dibuat menggunakan tepung ketan hitam, sementara cookies dan scoopable cookies dibuat dengan tepung singkong, stevia, dan zero-calorie sweetener tanpa pemanis buatan. Dengan kualitas homemade dan rasa yang tetap premium, Moobits menawarkan cara yang lebih sehat untuk menikmati dessert favoritmu dengan lebih tenang."
+          : "Our brownies and cakes are made with black glutinous rice flour, while our cookies and scoopable cookies are made with cassava flour, stevia, and zero-calorie sweetener with no artificial sweeteners. With homemade quality and a premium satisfying taste, Moobits offers a healthier way to enjoy your favorite desserts with greater peace of mind."}
+      </p>
     </div>
 
     <div className="rounded-3xl bg-white border border-black/5 p-8 shadow-sm">
-    <img
-  src="/assets/about/meaning-moobits.png"
-  alt="Moobits logo"
-  className="w-full h-52 object-contain rounded-2xl mb-6 bg-[#FDFBF7] p-6"
-/>
+      <img
+        src="/assets/about/meaning-moobits.png"
+        alt="Moobits logo"
+        className="w-full h-52 object-contain rounded-2xl mb-6 bg-[#FDFBF7] p-6"
+      />
+
       <p className="text-xs uppercase tracking-[0.25em] text-[#8D5B4C] font-bold mb-4">
-  {lang === "id" ? "Makna Moobits" : "Meaning of Moobits"}
-</p>
+        {lang === "id" ? "Makna Moobits" : "Meaning of Moobits"}
+      </p>
 
-<h2 className="text-3xl font-bold text-[#121212] mb-6 leading-tight">
-  Mood in a Bites
-</h2>
+      <h2 className="text-3xl font-bold text-[#121212] mb-6 leading-tight">
+        Mood in a Bites
+      </h2>
 
-<p className="text-[#4B4B4B] leading-8 mb-5">
-  {lang === "id"
-    ? "Nama Moobits terinspirasi dari “Mood in a Bites”, yang menggambarkan harapan Moobits untuk menghadirkan mood yang lebih baik lewat setiap gigitan."
-    : "The name Moobits is inspired by “Mood in a Bites”, which reflects Moobits’ hope to bring a better mood through every bite."}
-</p>
+      <p className="text-[#4B4B4B] leading-8 mb-5">
+        {lang === "id"
+          ? "Nama Moobits terinspirasi dari “Mood in a Bites”, yang menggambarkan harapan Moobits untuk menghadirkan mood yang lebih baik lewat setiap gigitan."
+          : "The name Moobits is inspired by “Mood in a Bites”, which reflects Moobits’ hope to bring a better mood through every bite."}
+      </p>
 
-<p className="text-[#4B4B4B] leading-8">
-  {lang === "id"
-    ? "Moobits ingin menjadi sweet treats yang dekat dengan keseharian customer: bisa jadi self treat, teman kerja atau belajar, camilan keluarga, sampai pilihan kecil untuk berbagi kebahagiaan."
-    : "Moobits is made to be part of everyday moments: as a self treat, a study or work companion, a family snack, or a little way to share happiness."}
-</p>
+      <p className="text-[#4B4B4B] leading-8">
+        {lang === "id"
+          ? "Moobits ingin menjadi sweet treats yang dekat dengan keseharian customer: bisa jadi self treat, teman kerja atau belajar, camilan keluarga, sampai pilihan kecil untuk berbagi kebahagiaan."
+          : "Moobits is made to be part of everyday moments: as a self treat, a study or work companion, a family snack, or a little way to share happiness."}
+      </p>
     </div>
   </div>
 </section>
@@ -243,115 +255,6 @@ export default function About() {
     className="max-h-full max-w-full object-contain drop-shadow-xl serve-image-wiggle"
   />
 </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-                        {/* Values */}
-      <section className="px-6 sm:px-10 lg:px-20 py-16 bg-[#FDFBF7]">
-        <div className="max-w-6xl mx-auto">
-          <div className="max-w-3xl mb-12">
-            <p className="text-xs uppercase tracking-[0.25em] text-[#8D5B4C] font-bold mb-4">
-              {lang === "id" ? "Nilai Moobits" : "Our Values"}
-            </p>
-
-            <h2 className="text-4xl sm:text-5xl font-bold text-[#121212] leading-tight">
-              {lang === "id"
-                ? "Apa yang membuat Moobits, Moobits."
-                : "What makes Moobits, Moobits."}
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="rounded-[1.75rem] bg-white border border-black/5 p-7 shadow-sm">
-              <div className="h-1.5 w-10 rounded-full bg-[#8D5B4C] mb-6" />
-
-              <div className="w-12 h-12 rounded-2xl bg-[#8D5B4C]/10 flex items-center justify-center mb-5">
-                <Home className="w-6 h-6 text-[#8D5B4C]" />
-              </div>
-
-              <h3 className="text-xl font-bold text-[#121212] mb-3">
-                Homemade
-              </h3>
-
-              <p className="text-[#4B4B4B] leading-7">
-                {lang === "id"
-                  ? "Diolah langsung dari dapur kami dengan sentuhan personal."
-                  : "Made from our kitchen with a warm personal touch."}
-              </p>
-            </div>
-
-            <div className="rounded-[1.75rem] bg-white border border-black/5 p-7 shadow-sm">
-              <div className="h-1.5 w-10 rounded-full bg-[#86A789] mb-6" />
-
-              <div className="w-12 h-12 rounded-2xl bg-[#86A789]/15 flex items-center justify-center mb-5">
-                <PackageCheck className="w-6 h-6 text-[#5F8D68]" />
-              </div>
-
-              <h3 className="text-xl font-bold text-[#121212] mb-3">
-                {lang === "id" ? "Freshly Made by Order" : "Freshly Made by Order"}
-              </h3>
-
-              <p className="text-[#4B4B4B] leading-7">
-                {lang === "id"
-                  ? "Setiap pesanan dibuat baru, bukan stok lama."
-                  : "Every order is freshly made, not taken from old stock."}
-              </p>
-            </div>
-
-            <div className="rounded-[1.75rem] bg-white border border-black/5 p-7 shadow-sm">
-              <div className="h-1.5 w-10 rounded-full bg-[#FCD34D] mb-6" />
-
-              <div className="w-12 h-12 rounded-2xl bg-[#FCD34D]/20 flex items-center justify-center mb-5">
-                <Wallet className="w-6 h-6 text-[#C28A00]" />
-              </div>
-
-              <h3 className="text-xl font-bold text-[#121212] mb-3">
-                Affordable
-              </h3>
-
-              <p className="text-[#4B4B4B] leading-7">
-                {lang === "id"
-                  ? "Harga ramah untuk camilan yang tetap premium."
-                  : "Friendly prices for sweet treats that still feel premium."}
-              </p>
-            </div>
-
-            <div className="rounded-[1.75rem] bg-white border border-black/5 p-7 shadow-sm">
-              <div className="h-1.5 w-10 rounded-full bg-[#9B2C2C] mb-6" />
-
-              <div className="w-12 h-12 rounded-2xl bg-[#9B2C2C]/10 flex items-center justify-center mb-5">
-                <CalendarDays className="w-6 h-6 text-[#9B2C2C]" />
-              </div>
-
-              <h3 className="text-xl font-bold text-[#121212] mb-3">
-                Daily Treats
-              </h3>
-
-              <p className="text-[#4B4B4B] leading-7">
-                {lang === "id"
-                  ? "Pas dinikmati sehari-hari, bukan cuma momen spesial."
-                  : "Made for everyday cravings, not only special moments."}
-              </p>
-            </div>
-
-            <div className="rounded-[1.75rem] bg-white border border-black/5 p-7 shadow-sm">
-              <div className="h-1.5 w-10 rounded-full bg-[#3B82F6] mb-6" />
-
-              <div className="w-12 h-12 rounded-2xl bg-[#3B82F6]/10 flex items-center justify-center mb-5">
-                <Smile className="w-6 h-6 text-[#3B82F6]" />
-              </div>
-
-              <h3 className="text-xl font-bold text-[#121212] mb-3">
-                Mood Booster
-              </h3>
-
-              <p className="text-[#4B4B4B] leading-7">
-                {lang === "id"
-                  ? "Manis kecil yang bikin hari kamu lebih baik."
-                  : "A little sweetness to make your day feel better."}
-              </p>
             </div>
           </div>
         </div>

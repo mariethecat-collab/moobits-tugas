@@ -18,46 +18,38 @@ export const buildGenericWa = (lang = "id") => {
 };
 
 const COOKIE_IMAGES = {
-  classic_og:
-    "https://customer-assets.emergentagent.com/job_2d886d91-6abb-40c6-9e2f-b68641f5a7ed/artifacts/8s8pnu10_The%20Classic%20OG%20Cookies.png",
-  velvet_crush:
-    "https://customer-assets.emergentagent.com/job_2d886d91-6abb-40c6-9e2f-b68641f5a7ed/artifacts/ks3xrubv_The%20Velvet%20Crush%20Cookies.png",
-  matcha:
-    "https://customer-assets.emergentagent.com/job_2d886d91-6abb-40c6-9e2f-b68641f5a7ed/artifacts/swvvr9td_The%20Matcha%20Cookies.png",
-  blue_monstiez:
-    "https://customer-assets.emergentagent.com/job_2d886d91-6abb-40c6-9e2f-b68641f5a7ed/artifacts/ao9drma2_The%20Blue%20Monstiez%20Cookies.png",
+  classic_og: "/assets/products/classic-og.png",
+  velvet_crush: "/assets/products/velvet-crush.png",
+  matcha: "/assets/products/matcheese-cookies.png",
+  blue_monstiez: "/assets/products/blue-monstiez.png",
 };
 
-export const LOGO_URL =
-  "https://customer-assets.emergentagent.com/job_2d886d91-6abb-40c6-9e2f-b68641f5a7ed/artifacts/faqatn4h_Logo%20Moobits.png";
+const SCOOPABLE_IMAGES = {
+  original: "/assets/products/scoopable-original.png",
+  velvet_crush: "/assets/products/scoopable-velvet-crush.png",
+  matcheese: "/assets/products/scoopable-matcheese.png",
+  double_choco: "/assets/products/scoopable-double-choco.png",
+};
+
+export const LOGO_URL = "/assets/logo/logo-moobits.png";
 
 const BOLU_IMAGES = {
-  ketan_hitam_lumer:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/lrn3thnd_Bolu%20Mini%20Ketan%20Hitam%20Isian%20Keju%20Lumer.png",
-  ketan_hitam_parut:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/hnz942qf_Bolu%20Mini%20Ketan%20Hitam%20Topping%20Keju%20Parut.png",
-  redvelvet_lumer:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/eaag6i5n_Bolu%20Mini%20Red%20Velvet%20Isian%20Keju%20Lumer.png",
-  redvelvet_parut:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/lm6bcgjz_Bolu%20Mini%20Red%20Velvet%20Topping%20Keju%20Parut.png",
-  pandan_lumer:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/9ranplh2_Bolu%20Mini%20Pandan%20Isian%20Keju%20Lumer.png",
-  pandan_parut:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/w9sjxxyk_Bolu%20Mini%20Pandan%20Topping%20Keju%20Parut.png",
+  ketan_hitam_lumer: "/assets/products/bolu-mini-ketan-hitam-lumer.png",
+  ketan_hitam_parut: "/assets/products/bolu-mini-ketan-hitam-parut.png",
+  redvelvet_lumer: "/assets/products/bolu-mini-redvelvet-lumer.png",
+  redvelvet_parut: "/assets/products/bolu-mini-redvelvet-parut.png",
+  pandan_lumer: "/assets/products/bolu-mini-pandan-lumer.png",
+  pandan_parut: "/assets/products/bolu-mini-pandan-parut.png",
 };
 
 const BOLU_BIG_IMAGES = {
-  ketan_hitam:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/ly3jrmjj_Bolu%20Ketan%20Hitam%20Isian%20Keju%20Lumer.png",
-  pandan:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/fwllb8fc_Bolu%20Pandan%20Isian%20Keju%20Lumer.png",
+  ketan_hitam: "/assets/products/bolu-big-ketan-hitam.png",
+  pandan: "/assets/products/bolu-big-pandan.png",
 };
 
 const BROWNIES_IMAGES = {
-  keju_full:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/5vhizhqd_Brownies%20Ketan%20Hitam%20Topping%20Keju%20Parut%20Full.png",
-  half_half:
-    "https://customer-assets.emergentagent.com/job_moobits-launch/artifacts/34986dvy_Brownies%20Ketan%20Hitam%20Topping%2050%25%20Keju%20Parut%2050%25%20Chocochips.png",
+  keju_full: "/assets/products/brownies-keju-full.png",
+  half_half: "/assets/products/brownies-half-half.png",
 };
 
 // Each product: id, name, category, image (or illustration key), labels, price, discountPct, size,
@@ -102,7 +94,7 @@ export const products = [
   },
   {
     id: "matcha-cookies",
-    name: "The Matcha Cookies",
+    name: "The Matcheese Cookies",
     category: "Cookies",
     image: COOKIE_IMAGES.matcha,
     labels: ["New Menu"],
@@ -135,6 +127,80 @@ export const products = [
       "A playful blue cookie with a creamy sweet taste and a fun look, made for anyone who loves unique sweet treats.",
     textureId: ["Chewy", "Soft", "Chunky", "Playful bites"],
     textureEn: ["Chewy", "Soft", "Chunky", "Playful bites"],
+  },
+
+  // ===== SCOOPABLE COOKIES =====
+  {
+    id: "scoopable-original",
+    name: "Scoopable Original",
+    category: "Cookies",
+    image: SCOOPABLE_IMAGES.original,
+    labels: ["New Menu"],
+    price: 15000,
+    bestFor: ["Self Treat", "Teman Ngopi", "Gift"],
+    discountPct: 20,
+    size: "8 × 8 cm",
+    accent: "#8D5B4C",
+    descId:
+      "Scoopable cookies original dengan rasa buttery chocolate yang familiar, lembut, dan comforting. Versi praktis dari cookies favorit yang bisa dinikmati langsung dengan sendok.",
+    descEn:
+      "Original scoopable cookies with a familiar buttery chocolate taste, soft texture, and comforting feel. A practical version of your favorite cookie to enjoy straight with a spoon.",
+    textureId: ["Soft baked", "Buttery", "Chocolatey"],
+    textureEn: ["Soft baked", "Buttery", "Chocolatey"],
+  },
+  {
+    id: "scoopable-velvet-crush",
+    name: "Scoopable Velvet Crush",
+    category: "Cookies",
+    image: SCOOPABLE_IMAGES.velvet_crush,
+    labels: ["New Menu"],
+    price: 15000,
+    bestFor: ["Self Treat", "Teman Ngopi", "Gift"],
+    discountPct: 20,
+    size: "8 × 8 cm",
+    accent: "#9B2C2C",
+    descId:
+      "Scoopable red velvet dengan rasa manis lembut, warna bold, dan isian cream cheese yang creamy. Cocok buat kamu yang suka dessert rich tapi tetap smooth.",
+    descEn:
+      "Scoopable red velvet with a soft sweet taste, bold color, and creamy cream cheese filling. Perfect for anyone who loves a rich yet smooth dessert.",
+    textureId: ["Soft baked", "Cream cheese", "Velvety"],
+    textureEn: ["Soft baked", "Cream cheese", "Velvety"],
+  },
+  {
+    id: "scoopable-matcheese",
+    name: "Scoopable Matcheese",
+    category: "Cookies",
+    image: SCOOPABLE_IMAGES.matcheese,
+    labels: ["New Menu"],
+    price: 15000,
+    bestFor: ["Self Treat", "Teman Ngopi", "Gift"],
+    discountPct: 20,
+    size: "8 × 8 cm",
+    accent: "#86A789",
+    descId:
+      "Scoopable matcha dengan rasa earthy yang kalem, dipadukan isian cream cheese yang creamy dan balance. Rasanya lembut, premium, dan nggak bikin enek.",
+    descEn:
+      "Scoopable matcha with a calm earthy taste, paired with creamy and balanced cream cheese filling. Soft, premium, and not overwhelming.",
+    textureId: ["Soft baked", "Earthy", "Cream cheese"],
+    textureEn: ["Soft baked", "Earthy", "Cream cheese"],
+  },
+  {
+    id: "scoopable-double-choco",
+    name: "Scoopable Double Choco",
+    category: "Cookies",
+    image: SCOOPABLE_IMAGES.double_choco,
+    labels: ["New Menu"],
+    price: 15000,
+    bestFor: ["Self Treat", "Teman Ngopi", "Gift"],
+    discountPct: 20,
+    size: "8 × 8 cm",
+    accent: "#6B4226",
+    descId:
+      "Scoopable cookie cokelat dengan rasa yang lebih rich, bold, dan extra chocolatey. Di dalamnya ada isian lelehan cokelat yang lumer buat gigitan yang lebih satisfying.",
+    descEn:
+      "Scoopable chocolate cookie with a richer, bolder, and extra chocolatey taste. Filled with molten chocolate for a more satisfying bite.",
+    textureId: ["Soft baked", "Rich choco", "Molten center"],
+    textureEn: ["Soft baked", "Rich choco", "Molten center"],
   },
 
   // ===== BOLU MINI =====
@@ -334,8 +400,7 @@ export const COOKIE_BUNDLE = {
   nameEn: "4-Variant Cookie Bundle",
   category: "Cookies",
   isBundle: true,
-  image:
-    "https://customer-assets.emergentagent.com/job_2d886d91-6abb-40c6-9e2f-b68641f5a7ed/artifacts/faqatn4h_Logo%20Moobits.png",
+  image: LOGO_URL,
   // Composition (1 of each cookie)
   contents: ["classic-og", "velvet-crush", "matcha-cookies", "blue-monstiez"],
   originalPrice: 46000, // 10000 + 12000 + 12000 + 12000
@@ -346,8 +411,8 @@ export const COOKIE_BUNDLE = {
     "Satu set lengkap 4 varian cookies Moobits. Diskon 10% untuk paket bundling.",
   descEn:
     "A complete set of all 4 Moobits cookie variants. 10% off bundle promo.",
-  textureId: ["1× Classic OG", "1× Velvet Crush", "1× Matcha", "1× Blue Monstiez"],
-  textureEn: ["1× Classic OG", "1× Velvet Crush", "1× Matcha", "1× Blue Monstiez"],
+  textureId: ["1× Classic OG", "1× Velvet Crush", "1× Matcheese", "1× Blue Monstiez"],
+  textureEn: ["1× Classic OG", "1× Velvet Crush", "1× Matcheese", "1× Blue Monstiez"],
 };
 
 export const formatIDR = (n) => `Rp${n.toLocaleString("id-ID")}`;

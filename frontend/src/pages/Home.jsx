@@ -54,7 +54,14 @@ const SectionTitle = ({ eyebrow, title, sub, color, align = "left" }) => (
 export default function Home() {
   const { t, lang } = useLang();
   const { addItem } = useCart();
-  const cookies = products.filter((p) => p.category === "Cookies");
+  const cookies = [
+  "classic-og",
+  "velvet-crush",
+  "matcha-cookies",
+  "blue-monstiez",
+]
+  .map((id) => products.find((p) => p.id === id))
+  .filter(Boolean);
   const bestSellers = products.filter(
     (p) =>
       (p.id === "bm-ketan-hitam-lumer" || p.id === "bm-pandan-lumer")
@@ -70,7 +77,7 @@ export default function Home() {
   };
 
   return (
-    <div data-testid="page-home">
+    <div data-testid="page-home" className="fade-up">
       {/* ===================== HERO ===================== */}
       <section className="relative overflow-hidden">
         {/* Soft cream backdrop blobs */}
@@ -207,24 +214,43 @@ export default function Home() {
             <div className="md:col-span-5">
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  { t: "Homemade", a: "#8D5B4C" },
-                  { t: "Fresh by Order", a: "#86A789" },
-                  { t: "Daily Treats", a: "#FCD34D" },
-                  { t: "Mood Booster", a: "#9B2C2C" },
-                ].map((c) => (
-                  <div
-                    key={c.t}
-                    className="rounded-2xl bg-[#FDFBF7] p-4 ring-1 ring-black/5"
-                  >
-                    <span
-                      className="block h-1.5 w-8 rounded-full"
-                      style={{ background: c.a }}
-                    />
-                    <div className="mt-3 font-display font-semibold text-[15px] text-[#121212]">
-                      {c.t}
+                  { t: "Homemade", a: "#8D5B4C", icon: Cookie },
+                  { t: "Fresh by Order", a: "#86A789", icon: Leaf },
+                  { t: "Daily Treats", a: "#FCD34D", icon: Sparkles },
+                  { t: "Mood Booster", a: "#9B2C2C", icon: Heart },
+                ].map((c) => {
+                  const Icon = c.icon;
+
+                  return (
+                    <div
+                      key={c.t}
+                      className="group rounded-2xl bg-[#FDFBF7] p-4 ring-1 ring-black/5 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_18px_46px_-34px_rgba(141,91,76,0.5)]"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div
+                          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-105"
+                          style={{
+                            background: `${c.a}1A`,
+                            color: c.a,
+                          }}
+                        >
+                          <Icon size={19} strokeWidth={2.3} />
+                        </div>
+
+                        <div>
+                          <span
+                            className="block h-1.5 w-8 rounded-full"
+                            style={{ background: c.a }}
+                          />
+
+                          <div className="mt-2 font-display font-semibold text-[15px] text-[#121212]">
+                            {c.t}
+                          </div>
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </div>

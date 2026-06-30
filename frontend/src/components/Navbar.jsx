@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { Menu, X, ShoppingBag } from "lucide-react";
+import { Menu, X, ShoppingBag, ChevronDown } from "lucide-react";
 import { useLang } from "../i18n/LanguageContext";
 import { buildGenericWa, LOGO_URL } from "../data/products";
 import { useCart } from "../cart/CartContext";
@@ -33,6 +33,7 @@ export default function Navbar() {
   const { setIsOpen: setCartOpen, totals } = useCart();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -44,6 +45,7 @@ export default function Navbar() {
 
   useEffect(() => {
     setOpen(false);
+    setAboutOpen(false);
   }, [location.pathname]);
 
   return (
@@ -81,12 +83,116 @@ export default function Navbar() {
 
           {/* Desktop nav */}
           <nav className="hidden lg:flex items-center gap-7 xl:gap-8">
-            <NavItem to="/">{t.nav.home}</NavItem>
-            <NavItem to="/about">{t.nav.about}</NavItem>
-            <NavItem to="/menu">{t.nav.menu}</NavItem>
+            <NavItem to="/">
+              {lang === "id" ? "Beranda" : "Home"}
+            </NavItem>
+
+            <div
+              className="relative"
+              onMouseEnter={() => setAboutOpen(true)}
+              onMouseLeave={() => setAboutOpen(false)}
+            >
+              <Link
+                to="/about"
+                onClick={() => setAboutOpen(false)}
+                className={`relative flex items-center gap-1 px-1 py-2 text-[15px] font-medium transition-colors duration-200 group ${location.pathname === "/about" ||
+                  location.pathname === "/market-insight" ||
+                  location.pathname === "/validation" ||
+                  location.pathname === "/business-model" ||
+                  location.pathname === "/performance" ||
+                  location.pathname === "/our-team" ||
+                  location.pathname === "/our-journey"
+                  ? "text-[#121212]"
+                  : "text-[#525252] hover:text-[#121212]"
+                  }`}
+              >
+                {lang === "id" ? "Tentang" : "About"}
+                <ChevronDown
+                  size={14}
+                  className={`transition-transform duration-200 ${aboutOpen ? "rotate-180" : ""
+                    }`}
+                />
+
+                <span
+                  className={`pointer-events-none absolute -bottom-0.5 left-0 h-[2px] rounded-full bg-[#FCD34D] transition-all duration-300 ${location.pathname === "/about" ||
+                    location.pathname === "/market-insight" ||
+                    location.pathname === "/validation" ||
+                    location.pathname === "/business-model" ||
+                    location.pathname === "/performance" ||
+                    location.pathname === "/our-team" ||
+                    location.pathname === "/our-journey"
+                    ? "w-full"
+                    : "w-0 group-hover:w-full"
+                    }`}
+                />
+              </Link>
+
+              <div
+                className={`absolute left-1/2 top-full -translate-x-1/2 pt-4 transition-all duration-300 ${aboutOpen
+                  ? "opacity-100 translate-y-0 pointer-events-auto"
+                  : "opacity-0 -translate-y-1 pointer-events-none"
+                  }`}
+              >
+                <div className="flex items-center gap-2 rounded-[1.5rem] border border-black/5 bg-white/95 px-3 py-3 shadow-[0_24px_70px_-36px_rgba(0,0,0,0.35)] backdrop-blur-xl">
+                  <Link
+                    to="/market-insight"
+                    className="group relative whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-semibold text-[#525252] transition-all hover:bg-[#FDFBF7] hover:text-[#121212]"
+                  >
+                    {lang === "id" ? "Insight Pasar" : "Market Insight"}
+                    <span className="pointer-events-none absolute left-4 right-4 bottom-1.5 h-[2px] origin-left scale-x-0 rounded-full bg-[#FCD34D] transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                  </Link>
+
+                  <Link
+                    to="/validation"
+                    className="group relative whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-semibold text-[#525252] transition-all hover:bg-[#FDFBF7] hover:text-[#121212]"
+                  >
+                    {lang === "id" ? "Validasi" : "Validation"}
+                    <span className="pointer-events-none absolute left-4 right-4 bottom-1.5 h-[2px] origin-left scale-x-0 rounded-full bg-[#FCD34D] transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                  </Link>
+
+                  <Link
+                    to="/business-model"
+                    className="group relative whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-semibold text-[#525252] transition-all hover:bg-[#FDFBF7] hover:text-[#121212]"
+                  >
+                    {lang === "id" ? "Model Bisnis" : "Business Model"}
+                    <span className="pointer-events-none absolute left-4 right-4 bottom-1.5 h-[2px] origin-left scale-x-0 rounded-full bg-[#FCD34D] transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                  </Link>
+
+                  <Link
+                    to="/performance"
+                    className="group relative whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-semibold text-[#525252] transition-all hover:bg-[#FDFBF7] hover:text-[#121212]"
+                  >
+                    {lang === "id" ? "Performa" : "Performance"}
+                    <span className="pointer-events-none absolute left-4 right-4 bottom-1.5 h-[2px] origin-left scale-x-0 rounded-full bg-[#FCD34D] transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                  </Link>
+
+                  <Link
+                    to="/our-team"
+                    className="group relative whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-semibold text-[#525252] transition-all hover:bg-[#FDFBF7] hover:text-[#121212]"
+                  >
+                    {t.nav.ourTeam || "Our Team"}
+                    <span className="pointer-events-none absolute left-4 right-4 bottom-1.5 h-[2px] origin-left scale-x-0 rounded-full bg-[#FCD34D] transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                  </Link>
+
+                  <Link
+                    to="/our-journey"
+                    className="group relative whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-semibold text-[#525252] transition-all hover:bg-[#FDFBF7] hover:text-[#121212]"
+                  >
+                    {lang === "id" ? "Kisah Kami" : "Our Journey"}
+                    <span className="pointer-events-none absolute left-4 right-4 bottom-1.5 h-[2px] origin-left scale-x-0 rounded-full bg-[#FCD34D] transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+            <NavItem to="/products">
+              {lang === "id" ? "Produk" : "Products"}
+            </NavItem>
             <NavItem to="/order-guide">{t.nav.orderGuide}</NavItem>
             <NavItem to="/faq">{t.nav.faq}</NavItem>
-            <NavItem to="/bulk-order">{t.nav.bulkOrder}</NavItem>
+            <NavItem to="/bulk-order">
+              {lang === "id" ? "Pesanan Besar" : "Bulk Order"}
+            </NavItem>
           </nav>
 
           {/* Right cluster */}
@@ -173,13 +279,74 @@ export default function Navbar() {
           className="flex flex-col px-6 py-5 gap-1"
           data-testid="mobile-nav"
         >
+          <Link
+            to="/"
+            data-testid="mobile-nav-link-home"
+            className="py-3 text-[16px] font-medium text-[#121212] border-b border-black/5"
+          >
+            {lang === "id" ? "Beranda" : "Home"}
+          </Link>
+
+          <div className="border-b border-black/5 py-3">
+            <Link
+              to="/about"
+              data-testid="mobile-nav-link-about"
+              className="flex items-center justify-between text-[16px] font-medium text-[#121212]"
+            >
+              {lang === "id" ? "Tentang" : "About"}
+              <ChevronDown size={15} />
+            </Link>
+
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Link
+                to="/market-insight"
+                className="rounded-full bg-[#FDFBF7] px-3 py-2 text-[13px] font-semibold text-[#525252]"
+              >
+                {lang === "id" ? "Insight Pasar" : "Market Insight"}
+              </Link>
+
+              <Link
+                to="/validation"
+                className="rounded-full bg-[#FDFBF7] px-3 py-2 text-[13px] font-semibold text-[#525252]"
+              >
+                {lang === "id" ? "Validasi" : "Validation"}
+              </Link>
+
+              <Link
+                to="/business-model"
+                className="rounded-full bg-[#FDFBF7] px-3 py-2 text-[13px] font-semibold text-[#525252]"
+              >
+                {lang === "id" ? "Model Bisnis" : "Business Model"}
+              </Link>
+
+              <Link
+                to="/performance"
+                className="rounded-full bg-[#FDFBF7] px-3 py-2 text-[13px] font-semibold text-[#525252]"
+              >
+                {lang === "id" ? "Performa" : "Performance"}
+              </Link>
+
+              <Link
+                to="/our-team"
+                className="rounded-full bg-[#FDFBF7] px-3 py-2 text-[13px] font-semibold text-[#525252]"
+              >
+                {t.nav.ourTeam || "Our Team"}
+              </Link>
+
+              <Link
+                to="/our-journey"
+                className="rounded-full bg-[#FDFBF7] px-3 py-2 text-[13px] font-semibold text-[#525252]"
+              >
+                {lang === "id" ? "Kisah Kami" : "Our Journey"}
+              </Link>
+            </div>
+          </div>
+
           {[
-            ["/", t.nav.home],
-            ["/about", t.nav.about],
-            ["/menu", t.nav.menu],
+            ["/products", lang === "id" ? "Produk" : "Products"],
             ["/order-guide", t.nav.orderGuide],
             ["/faq", t.nav.faq],
-            ["/bulk-order", t.nav.bulkOrder],
+            ["/bulk-order", lang === "id" ? "Pesanan Besar" : "Bulk Order"],
           ].map(([to, label]) => (
             <Link
               key={to}

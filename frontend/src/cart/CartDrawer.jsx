@@ -31,7 +31,7 @@ const addCookieBundle = () => {
   addItem(
     "bundle-cookies-4",
     1,
-    "Bundle berisi The Classic OG, The Velvet Crush, The Matcha Cookies, dan The Blue Monstiez."
+    "Bundle berisi The Classic OG, The Velvet Crush, The Matcheese Cookies, dan The Blue Monstiez."
   );
 };
 

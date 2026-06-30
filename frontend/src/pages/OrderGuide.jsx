@@ -2,12 +2,13 @@ import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { useLang } from "../i18n/LanguageContext";
 import { buildGenericWa } from "../data/products";
 import LoyaltyCard from "../components/LoyaltyCard";
+import MarketingSalesDelivery from "../components/MarketingSalesDelivery";
 
 export default function OrderGuide() {
   const { t, lang } = useLang();
   const og = t.orderGuidePage;
   return (
-    <div data-testid="page-order-guide">
+    <div data-testid="page-order-guide" className="fade-up">
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -top-24 -right-20 h-[420px] w-[420px] rounded-full bg-[#86A789]/15 blur-3xl" />
@@ -63,6 +64,8 @@ export default function OrderGuide() {
           </div>
         </div>
       </section>
+
+       <MarketingSalesDelivery />
 
       {/* Rules */}
       <section className="py-12 md:py-16">
